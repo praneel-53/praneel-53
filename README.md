@@ -42,16 +42,6 @@ Computer Science student passionate about building things and learning how syste
 **[Relational-Demand-Flow](https://github.com/praneel-53/Relational-Demand-Flow)**
 GraphFlow GraphFlow is a prototype for relational demand forecasting in supply chains.
 
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=praneel-53&show_icons=true&theme=default&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=praneel-53&layout=compact&hide_border=true" height="165" />
-</p>
-
 ---
 
 <p align="center">⭐️ From <a href="https://github.com/praneel-53">praneel-53</a></p>
